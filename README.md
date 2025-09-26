@@ -1,2 +1,3 @@
 # portugol
-soluções de algoritimos das provas realizadas
+repositório principal
+
